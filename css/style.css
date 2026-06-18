@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body {
+    background: linear-gradient(
+        135deg,
+        #dac9f8,
+        #d5ddfb,
+        #f5f3ff
+    );
+    min-height: 100vh;
+
+}
+
+.main-card{
+ width: 850px;
+    max-width: 90%;
+
+    border-radius: 20px;
+    padding: 40px;
+
+background-color: #ffffff;
+    color: #1f2937;
+
+    border: 1px solid rgba(188,140,238,.15);
+
+    box-shadow:
+        0 15px 35px rgba(15,23,42,.08),
+        0 0 25px rgba(188,140,238,.15);
+
+    transition: .3s;
+
+  }
+  .main-card:hover{
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 20px 45px rgba(15,23,42,.12),
+        0 0 35px rgba(60, 15, 108, 0.25);
+}
+.quote-icon {
+    font-size: 5rem;
+    color:#4c1884cd;
+    margin-bottom: 20px;
+}
+.quote-text{
+    font-size: 2rem;
+    font-weight: 600;
+    line-height: 1.7;
+    color: #421363;
+
+}
+.author{
+    text-align: right;
+    color: #421363;
+}
+
+.quote-btn{
+    background: transparent;
+    color:#051229;
+    border: 2px solid #421363;
+    padding: 12px 30px;
+    border-radius: 10px;
+    transition: .3s;
+}
+
+
+.quote-btn:hover{
+    background-color:#421363;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(110, 75, 123, 0.3);
+}
+.quote-btn i{
+    transition: transform .5s;
+}
+
+.quote-btn:hover .fa-rotate-right{
+    transform: rotate(180deg);
+}
+
+
+.main-title{
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 10px;
+    color: #421363;
+}
+
+.sub-title{
+    text-align: center;
+    color: #6b7280;
+    margin-bottom: 30px;
+}
+
+
+
+.dark-mode .main-title{
+    color: #ffffff;
+}
+
+.dark-mode .sub-title{
+    color: #cbd5e1;
+}
+
+
+
+
+
+.dark-mode{
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e1b4b,
+        #312e81
+    );
+}
+
+.dark-mode .main-card{
+    background-color: #232946;
+    color: #ffffff;
+
+    border: 1px solid rgba(255,255,255,.08);
+
+    box-shadow:
+        0 15px 40px rgba(0,0,0,.4),
+        0 0 35px rgba(188,140,238,.35);
+
+    transition: .3s;
+}
+
+.dark-mode .main-card:hover{
+    transform: translateY(-3px);
+}
+
+.dark-mode .quote-icon{
+    color: #bc8cee;
+}
+
+.dark-mode .quote-text{
+    color: #f8fafc;
+}
+
+.dark-mode .author{
+    color: #d8d8d8;
+}
+
+.dark-mode .quote-btn{
+    background: transparent;
+    color: #ffffff;
+    border: 2px solid #bc8cee;
+}
+
+.dark-mode .quote-btn:hover{
+    background-color: #bc8cee;
+    color: #232946;
+    box-shadow: 0 0 20px rgba(188,140,238,.5);
+}
+ 
